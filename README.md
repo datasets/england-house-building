@@ -4,7 +4,7 @@ England finished 142,000 new homes in 2025, less than half the 353,000 of 1968. 
 
 - **The target needs 300,000 homes a year; England is adding about 200,000.** Net additional dwellings were 204,000 in 2025-26, down every year since 2021-22 and well below the peak of 249,000 in 2019-20.
 - **Councils stopped building.** They built more than half of all new homes every year from 1947 to 1957, and 198,000 in 1953 alone; since 1993 they have never finished more than 3,000 in a year.
-- **Private builders have slowed sharply.** They finished 104,000 homes in 2025, down from 145,000 in 2022 and the fewest since the slump of 2009 to 2014. Starts fell to 109,000 in 2024, close to the 2009 low of 86,000.
+- **Private builders have slowed sharply.** They finished 104,000 homes in 2025, down from 145,000 in 2022 and the fewest since the slump of 2009 to 2014. Starts fell to 109,000 in 2024, the fourth-lowest since records began in 1978 (the low was 86,000 in 2009).
 - **Housing associations now build a quarter of new homes**, about 36,000 a year.
 
 ## Data
