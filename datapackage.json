@@ -1,0 +1,292 @@
+{
+  "name": "england-house-building",
+  "title": "New Homes Built in England since 1946, by Builder",
+  "description": "How many new homes are started and finished in England each year, by private builders, housing associations and councils, from 1946 to 2025, with the net change in housing stock since 2006-07. England finished 142,000 new homes in 2025, less than half the 1968 peak of 353,000; councils, which built 144,000 that year, finished 2,000. Net additions, the measure behind the government's 1.5 million homes target (300,000 a year), were 204,000 in 2025-26. From the Ministry of Housing, Communities and Local Government.",
+  "status": "structured",
+  "version": "2026.12.0",
+  "keywords": [
+    "house building",
+    "new homes England",
+    "housing completions",
+    "housing starts",
+    "council housing",
+    "social housing",
+    "1.5 million homes",
+    "net additional dwellings",
+    "housing supply",
+    "housing association",
+    "UK housing crisis",
+    "MHCLG"
+  ],
+  "licenses": [
+    {
+      "name": "OGL-UK-3.0",
+      "title": "Open Government Licence v3.0. Contains public sector information licensed under the Open Government Licence v3.0 (Ministry of Housing, Communities and Local Government).",
+      "path": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "MHCLG, Live tables on house building: Table 244, permanent dwellings started and completed, by tenure, England, historical calendar year series (published 17 December 2026, data to 2025)",
+      "path": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-house-building",
+      "version": "LiveTable244.ods retrieved 2026-12-18 from https://assets.publishing.service.gov.uk/media/6b229c2279d576f302ed27c2/LiveTable244.ods, sha256 6ae98d165b66ec274b8b062130b6bee4bf06add732b47780ed73bce257abe201"
+    },
+    {
+      "title": "MHCLG, Live tables on net supply of housing: Table 120, components of net housing supply, England, 2006-07 to 2025-26 (published 26 November 2026)",
+      "path": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-net-supply-of-housing",
+      "version": "Live_Table_120.ods retrieved 2026-12-18 from https://assets.publishing.service.gov.uk/media/6b06e9ae1467fac8f01bd6b6/Live_Table_120.ods, sha256 bf75ba0b3955782264cc2a786dead5c39393e91bb3bcdc47ce8417f0e06c9318"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-18"
+  },
+  "resources": [
+    {
+      "name": "starts-and-completions",
+      "path": "data/starts-and-completions.csv",
+      "title": "New homes started and completed in England, by builder, one row per calendar year, 1946-2025",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year."
+          },
+          {
+            "name": "private_starts",
+            "type": "integer",
+            "description": "Permanent new dwellings started by private enterprise (developers and other private builders), to the nearest 10. Starts are recorded from 1978."
+          },
+          {
+            "name": "housing_association_starts",
+            "type": "integer",
+            "description": "Permanent new dwellings started by housing associations (private registered providers), to the nearest 10. Starts are recorded from 1978."
+          },
+          {
+            "name": "local_authority_starts",
+            "type": "integer",
+            "description": "Permanent new dwellings started by local authorities (councils), to the nearest 10. Starts are recorded from 1978."
+          },
+          {
+            "name": "all_starts",
+            "type": "integer",
+            "description": "Permanent new dwellings started by all builders, to the nearest 10. Starts are recorded from 1978."
+          },
+          {
+            "name": "private_completions",
+            "type": "integer",
+            "description": "Permanent new dwellings completed by private enterprise (developers and other private builders), to the nearest 10."
+          },
+          {
+            "name": "housing_association_completions",
+            "type": "integer",
+            "description": "Permanent new dwellings completed by housing associations (private registered providers), to the nearest 10."
+          },
+          {
+            "name": "local_authority_completions",
+            "type": "integer",
+            "description": "Permanent new dwellings completed by local authorities (councils), to the nearest 10."
+          },
+          {
+            "name": "all_completions",
+            "type": "integer",
+            "description": "Permanent new dwellings completed by all builders, to the nearest 10."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "provisional or revised where MHCLG marks the year so; blank otherwise.",
+            "constraints": {
+              "enum": [
+                "",
+                "provisional",
+                "revised"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "net-additional-dwellings",
+      "path": "data/net-additional-dwellings.csv",
+      "title": "Net additional dwellings in England and its parts, one row per financial year, 2006-07 to 2025-26",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "financial_year"
+        ],
+        "fields": [
+          {
+            "name": "financial_year",
+            "type": "string",
+            "description": "Financial year, April to March (e.g. 2025-26)."
+          },
+          {
+            "name": "year_ending_march",
+            "type": "year",
+            "description": "Calendar year in which the financial year ends."
+          },
+          {
+            "name": "new_build_completions",
+            "type": "integer",
+            "description": "New homes completed."
+          },
+          {
+            "name": "net_conversions",
+            "type": "integer",
+            "description": "Homes gained by converting houses into flats, net of flats merged back."
+          },
+          {
+            "name": "net_change_of_use",
+            "type": "integer",
+            "description": "Homes gained from non-residential buildings (offices, shops, barns), net."
+          },
+          {
+            "name": "net_other_gains",
+            "type": "integer",
+            "description": "Other gains, net (e.g. caravans, houseboats)."
+          },
+          {
+            "name": "demolitions",
+            "type": "integer",
+            "description": "Homes demolished (subtracted from the total)."
+          },
+          {
+            "name": "census_adjustment",
+            "type": "integer",
+            "description": "Adjustment MHCLG adds to align with the 2011 and 2021 censuses, to 2020-21; blank after."
+          },
+          {
+            "name": "net_additional_dwellings",
+            "type": "integer",
+            "description": "Net additional dwellings: the change in England's housing stock over the year, the measure behind the 1.5 million homes target."
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "provisional or revised where MHCLG marks the year so; blank otherwise.",
+            "constraints": {
+              "enum": [
+                "",
+                "provisional",
+                "revised"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "completions-by-builder",
+      "title": "England finished 142,000 new homes in 2025, less than half the 1968 peak, and councils almost none",
+      "description": "New homes completed in England each year by private builders, housing associations and councils, 1946-2025 (2025 provisional).",
+      "resources": [
+        "starts-and-completions"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "transform": [
+          {
+            "fold": [
+              "private_completions",
+              "housing_association_completions",
+              "local_authority_completions"
+            ],
+            "as": [
+              "k",
+              "v"
+            ]
+          },
+          {
+            "calculate": "toNumber(datum.v)/1000",
+            "as": "homes"
+          },
+          {
+            "calculate": "toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "{'private_completions':'Private builders','housing_association_completions':'Housing associations','local_authority_completions':'Councils'}[datum.k]",
+            "as": "Builder"
+          },
+          {
+            "calculate": "{'private_completions':0,'housing_association_completions':1,'local_authority_completions':2}[datum.k]",
+            "as": "order"
+          }
+        ],
+        "mark": {
+          "type": "area"
+        },
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                1946,
+                2025
+              ]
+            },
+            "axis": {
+              "title": null,
+              "format": "d",
+              "tickCount": 8
+            }
+          },
+          "y": {
+            "field": "homes",
+            "type": "quantitative",
+            "stack": "zero",
+            "axis": {
+              "title": "New homes completed (thousands)"
+            }
+          },
+          "color": {
+            "field": "Builder",
+            "type": "nominal",
+            "title": null,
+            "sort": [
+              "Private builders",
+              "Housing associations",
+              "Councils"
+            ]
+          },
+          "order": {
+            "field": "order",
+            "type": "quantitative"
+          },
+          "tooltip": [
+            {
+              "field": "yr",
+              "type": "quantitative",
+              "format": "d",
+              "title": "Year"
+            },
+            {
+              "field": "Builder",
+              "type": "nominal"
+            },
+            {
+              "field": "homes",
+              "type": "quantitative",
+              "format": ",.1f",
+              "title": "Homes (thousands)"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
