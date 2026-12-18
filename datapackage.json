@@ -1,7 +1,7 @@
 {
   "name": "england-house-building",
   "title": "New Homes Built in England since 1946, by Builder",
-  "description": "How many new homes are started and finished in England each year, by private builders, housing associations and councils, from 1946 to 2025, with the net change in housing stock since 2006-07. England finished 142,000 new homes in 2025, less than half the 1968 peak of 353,000; councils, which built 144,000 that year, finished 2,000. Net additions, the measure behind the government's 1.5 million homes target (300,000 a year), were 204,000 in 2025-26. From the Ministry of Housing, Communities and Local Government.",
+  "description": "How many new homes are started and finished in England each year, by private builders, housing associations and councils, from 1946 to 2025, with the net change in housing stock since 2006-07. England finished 142,000 new homes in 2025, less than half the 1968 peak of 353,000; councils, which built 144,000 that year, finished 2,000. Net additions, the measure behind the government's target of 1.5 million homes in England this parliament (300,000 a year), were 204,000 in 2025-26. From the Ministry of Housing, Communities and Local Government.",
   "status": "structured",
   "version": "2026.12.0",
   "keywords": [
@@ -34,7 +34,7 @@
     {
       "title": "MHCLG, Live tables on net supply of housing: Table 120, components of net housing supply, England, 2006-07 to 2025-26 (published 26 November 2026)",
       "path": "https://www.gov.uk/government/statistical-data-sets/live-tables-on-net-supply-of-housing",
-      "version": "Live_Table_120.ods retrieved 2026-12-18 from https://assets.publishing.service.gov.uk/media/6b06e9ae1467fac8f01bd6b6/Live_Table_120.ods, sha256 bf75ba0b3955782264cc2a786dead5c39393e91bb3bcdc47ce8417f0e06c9318"
+      "version": "Live_Table_120.ods (archived as LiveTable120.ods) retrieved 2026-12-18 from https://assets.publishing.service.gov.uk/media/6b06e9ae1467fac8f01bd6b6/Live_Table_120.ods, sha256 bf75ba0b3955782264cc2a786dead5c39393e91bb3bcdc47ce8417f0e06c9318"
     }
   ],
   "upkeep": {
